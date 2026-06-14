@@ -1,0 +1,38 @@
+{
+  "header": {
+    "name": "Анастасія Розробниця",
+    "title": "Fullstack TypeScript Engineer",
+    "contacts": ["Email: anastasia@example.com", "Phone: +380 67 123 4567", "GitHub: github.com/anastasia"]
+  },
+  "summary": {
+    "text": "Досвідчена інженерка з глибоким розумінням патернів проєктування (GoF) та побудови гнучких enterprise-систем на TypeScript. Спеціалізуюся на створенні ETL-пайплайнів та реактивних веб-додатків."
+  },
+  "experience": {
+    "company": "Global Tech Solutions",
+    "period": "2024 - Теперішній час",
+    "projects": [
+      {
+        "title": "Реактивна система логування та аналітики",
+        "description": "Побудувала розподілений конвеєр обробки логів на базі патернів Mediator та Chain of Responsibility.",
+        "isRecent": true
+      },
+      {
+        "title": "Генератор документів на основі Composite & Bridge",
+        "description": "Розробила деревоподібну систему генерації звітів з підтримкою HTML, Markdown та PlainText форматів.",
+        "isRecent": false
+      }
+    ]
+  },
+  "education": {
+    "institution": "Національний Технічний Університест",
+    "degree": "Магістр комп'ютерних наук",
+    "years": "2019 - 2024"
+  },
+  "skills": {
+    "categories": [
+      "Languages: TypeScript, JavaScript, SQL",
+      "Patterns: GoF, SOLID, Clean Architecture",
+      "Tools: Node.js, Vite, Git"
+    ]
+  }
+}
